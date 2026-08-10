@@ -1,6 +1,6 @@
-#Link to access the app:
+# Link to access the app:
 
-https://counter-app-react-blush.vercel.app/
+# https://counter-app-react-blush.vercel.app/
 
 # React + Vite
 
